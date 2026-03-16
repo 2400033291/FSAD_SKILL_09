@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<title>Students List</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(to right,#4facfe,#00f2fe);
+text-align:center;
+padding-top:50px;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+width:70%;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+th,td{
+padding:12px;
+border:1px solid #ddd;
+}
+
+th{
+background:#333;
+color:white;
+}
+
+button{
+padding:6px 12px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.delete{
+background:red;
+color:white;
+}
+
+.add{
+background:green;
+color:white;
+margin-bottom:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Students List</h1>
+
+<button class="add" onclick="window.location.href='/add'">
+Add New Student
+</button>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Department</th>
+<th>Action</th>
+</tr>
+
+<tr th:each="s : ${students}">
+<td th:text="${s.id}"></td>
+<td th:text="${s.name}"></td>
+<td th:text="${s.department}"></td>
+
+<td>
+<a th:href="@{/delete/{id}(id=${s.id})}">
+<button class="delete">Delete</button>
+</a>
+</td>
+
+</tr>
+
+</table>
+
+</body>
+</html>

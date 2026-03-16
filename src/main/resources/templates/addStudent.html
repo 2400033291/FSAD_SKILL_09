@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Add Student</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f4f4f4;
+text-align:center;
+padding-top:80px;
+}
+
+form{
+background:white;
+padding:20px;
+width:300px;
+margin:auto;
+border-radius:10px;
+}
+
+input{
+width:90%;
+padding:8px;
+margin:8px;
+}
+
+button{
+padding:10px;
+background:#4CAF50;
+color:white;
+border:none;
+cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Add New Student</h2>
+
+<form action="/addStudent" method="post">
+
+<input type="number" name="id" placeholder="Student ID" required>
+
+<input type="text" name="name" placeholder="Student Name" required>
+
+<input type="text" name="department" placeholder="Department" required>
+
+<button type="submit">Add Student</button>
+
+</form>
+
+</body>
+</html>

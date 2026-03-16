@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Details</title>
+
+<style>
+body{
+font-family: Arial;
+background: linear-gradient(to right,#4facfe,#00f2fe);
+text-align:center;
+padding-top:50px;
+}
+
+.card{
+background:white;
+width:350px;
+margin:auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1{
+color:#333;
+}
+
+p{
+font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>Student Details</h1>
+
+<p><b>ID:</b> <span th:text="${student.id}"></span></p>
+<p><b>Name:</b> <span th:text="${student.name}"></span></p>
+<p><b>Department:</b> <span th:text="${student.department}"></span></p>
+
+</div>
+
+</body>
+</html>
